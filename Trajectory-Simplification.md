@@ -3,3 +3,5 @@ TrajSuite supports a number of algorithms of simplify trajectories (remove point
 An example of trajectory simplification in TrajSuite is illustrated below:
 
 ![trajectory simplification in trajsuite](https://i.imgur.com/XDtZxe8.jpg)
+
+This can be found by going Pre-processing >> Simplify Trajectories
