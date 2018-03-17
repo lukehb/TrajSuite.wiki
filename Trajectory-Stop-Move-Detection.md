@@ -6,3 +6,4 @@ An illustratation of POSMIT result in TrajSuite is shown below:
 
 ![posmit in trajsuite](https://i.imgur.com/kxwILEg.jpg)
 
+This can be found by going Pre-processing >> Find Stops/Moves >> POSMIT
