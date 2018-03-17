@@ -7,3 +7,5 @@ Given that each RoI has a unique id, TrajSuite can then transform the selected t
 A result of RoI/sequential pattern mining from TrajSuite is shown below:
 
 ![region of interest mining in trajsuite](https://i.imgur.com/RX1kcmJ.jpg)
+
+This can be found by going RoIs >> Mine RoIs
