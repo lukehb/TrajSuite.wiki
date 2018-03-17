@@ -1,0 +1,5 @@
+TrajSuite is fully open-source and designed to be easy to extend or customise. The whole software is composed of a series of Java 9 modules that simply provide functionality to the main application.
+
+If your contribution does not fit neatly into one of the existing modules it is recommended you make your own repository and bring in the [TrajSuite plugin repository](https://github.com/lukehb/137-trajsuitePlugin) and extend the service provider interfaces it exposes in order for your module to provide functionality back to TrajSuite.
+
+Examples of how to do this can be seen in any of the following TrajSuite modules: [clustering](https://github.com/lukehb/137-clustering), [simplification](https://github.com/lukehb/137-simplification), [stop/moves](https://github.com/lukehb/137-stopmove), and [RoIs](https://github.com/lukehb/137-roi).
