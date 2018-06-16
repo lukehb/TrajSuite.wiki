@@ -1,4 +1,4 @@
-When TrajSuite is launched it can also be interacted with through the console the launched it.
+When TrajSuite is launched it can also be interacted with through the console that launched it.
 
 All commands support -h for internal help (which is recommended for discovering parameters).
 
